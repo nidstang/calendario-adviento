@@ -1,0 +1,96 @@
+const releases = [
+  {
+    day: 1,
+    title: "Presentación de ElRancoDev",
+    format: "Vídeo",
+    level: "General",
+    icon: "▶",
+    description: "El punto de partida: qué es ElRancoDev, por qué nace este calendario y qué puedes esperar de los próximos 24 días.",
+    url: "https://elrancodev.es"
+  },
+  {
+    day: 2,
+    title: "Cuándo parar de introducir features",
+    format: "Reflexión en vídeo",
+    level: "Básico",
+    icon: "◆",
+    description: "Más no siempre es mejor. Una reflexión sobre cómo detectar cuándo una feature aporta valor y cuándo solo añade ruido.",
+    url: "https://elrancodev.es"
+  },
+  {
+    day: 3,
+    title: "Sobreingeniería en la orquestación de agentes",
+    format: "Artículo",
+    level: "Avanzado",
+    icon: "≡",
+    description: "Arquitecturas multiagente, complejidad accidental y señales de que estás resolviendo un problema que todavía no existe.",
+    url: "https://elrancodev.es"
+  },
+  {
+    day: 4,
+    title: "Modelos de decisión",
+    format: "Vídeo conceptual",
+    level: "Medio",
+    icon: "◇",
+    description: "Una introducción práctica a los modelos mentales que ayudan a tomar mejores decisiones técnicas y de producto.",
+    url: "https://elrancodev.es"
+  },
+  {
+    day: 5,
+    title: "Jev en la práctica",
+    format: "Tutorial",
+    level: "Medio",
+    icon: "⚙",
+    description: "De la teoría al código: un tutorial paso a paso para empezar a utilizar Jev en un caso real.",
+    url: "https://elrancodev.es"
+  }
+];
+
+const currentDay = 5;
+const grid = document.querySelector("#calendarGrid");
+const dialog = document.querySelector("#contentDialog");
+const closeDialog = dialog.querySelector(".dialog-close");
+
+function cardTemplate(day) {
+  const release = releases.find(item => item.day === day);
+  const isToday = day === currentDay;
+
+  if (!release) {
+    return `
+      <button class="day-card locked" type="button" disabled aria-label="Día ${day}, bloqueado">
+        <span class="day-number">${String(day).padStart(2, "0")}</span>
+        <span class="lock-shape" aria-hidden="true"></span>
+        <h3>???</h3>
+        <span class="card-meta"><span>BLOQUEADO</span><span>--</span></span>
+      </button>`;
+  }
+
+  return `
+    <button class="day-card ${isToday ? "today" : ""}" type="button" data-day="${day}" aria-label="Abrir día ${day}: ${release.title}">
+      <span class="day-number">${String(day).padStart(2, "0")}</span>
+      <span class="card-icon" aria-hidden="true">${release.icon}</span>
+      <h3>${release.title}</h3>
+      <span class="card-meta"><span>${release.format.toUpperCase()}</span><span>${release.level.toUpperCase()}</span></span>
+    </button>`;
+}
+
+grid.innerHTML = Array.from({ length: 24 }, (_, index) => cardTemplate(index + 1)).join("");
+
+grid.addEventListener("click", event => {
+  const card = event.target.closest("[data-day]");
+  if (!card) return;
+
+  const release = releases.find(item => item.day === Number(card.dataset.day));
+  document.querySelector("#dialogDay").textContent = String(release.day).padStart(2, "0");
+  document.querySelector("#dialogMeta").textContent = `${release.format} · NIVEL ${release.level}`;
+  document.querySelector("#dialogTitle").textContent = release.title;
+  document.querySelector("#dialogDescription").textContent = release.description;
+  document.querySelector("#dialogLink").href = release.url;
+  dialog.showModal();
+});
+
+closeDialog.addEventListener("click", () => dialog.close());
+dialog.addEventListener("click", event => {
+  if (event.target === dialog) dialog.close();
+});
+
