@@ -107,7 +107,7 @@ dialog p { margin-bottom: 28px; color: #656a75; font-size: 12px; line-height: 1.
   .community-cta { grid-column: 1/-1; text-align: center; }
 }
 @media (max-width: 620px) {
-  .shell { width: min(100% - 24px, 1120px); }
+  .shell { width: min(1120px, calc(100% - 24px)); }
   .hero { min-height: 620px; }
   .nav { height: 70px; }
   .nav-link { display: none; }
@@ -119,15 +119,24 @@ dialog p { margin-bottom: 28px; color: #656a75; font-size: 12px; line-height: 1.
   .section-heading { align-items: flex-start; flex-direction: column; gap: 20px; }
   .section-heading p { text-align: left; }
   .legend { justify-content: flex-start; gap: 12px; }
-  .calendar-grid { grid-template-columns: repeat(3, 1fr); gap: 9px; }
-  .day-card { min-height: 125px; padding: 10px; box-shadow: 3px 3px 0 var(--ink); }
+  .calendar-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; padding-right: 5px; }
+  .day-card { min-width: 0; min-height: 125px; padding: 10px; box-shadow: 3px 3px 0 var(--ink); }
   .day-number { font-size: 33px; }
   .card-icon { right: 9px; top: 10px; font-size: 15px; }
-  .day-card h3 { font-size: 9px; }
+  .day-card h3 { overflow-wrap: anywhere; font-size: 9px; }
+  .card-meta { gap: 4px; }
+  .card-meta span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .card-meta span:last-child { display: none; }
   .community-banner { grid-template-columns: 1fr; padding: 28px 22px; }
   .community-icon { width: 60px; height: 53px; }
   .community-cta { grid-column: auto; }
   .footer-inner { flex-direction: column; gap: 20px; }
+}
+@media (max-width: 480px) {
+  .calendar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .day-card { min-height: 145px; padding: 12px; }
+  .day-number { font-size: 38px; }
+  .day-card h3 { font-size: 10px; line-height: 1.35; }
+  .card-meta span:last-child { display: inline; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
