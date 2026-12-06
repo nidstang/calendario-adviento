@@ -6,7 +6,7 @@ const releases = [
     level: "General",
     icon: "▶",
     description: "El punto de partida: qué es ElRancoDev, por qué nace este calendario y qué puedes esperar de los próximos 24 días.",
-    url: "https://elrancodev.es"
+    url: "https://elrancodev.com/comunidad"
   },
   {
     day: 2,
@@ -15,7 +15,7 @@ const releases = [
     level: "Básico",
     icon: "◆",
     description: "Más no siempre es mejor. Una reflexión sobre cómo detectar cuándo una feature aporta valor y cuándo solo añade ruido.",
-    url: "https://elrancodev.es"
+    url: "https://elrancodev.com/comunidad"
   },
   {
     day: 3,
@@ -24,7 +24,7 @@ const releases = [
     level: "Avanzado",
     icon: "≡",
     description: "Arquitecturas multiagente, complejidad accidental y señales de que estás resolviendo un problema que todavía no existe.",
-    url: "https://elrancodev.es"
+    url: "https://elrancodev.com/comunidad"
   },
   {
     day: 4,
@@ -33,7 +33,7 @@ const releases = [
     level: "Medio",
     icon: "◇",
     description: "Una introducción práctica a los modelos mentales que ayudan a tomar mejores decisiones técnicas y de producto.",
-    url: "https://elrancodev.es"
+    url: "https://elrancodev.com/comunidad"
   },
   {
     day: 5,
@@ -42,11 +42,20 @@ const releases = [
     level: "Medio",
     icon: "⚙",
     description: "De la teoría al código: un tutorial paso a paso para empezar a utilizar Jev en un caso real.",
-    url: "https://elrancodev.es"
+    url: "https://elrancodev.com/comunidad"
+  },
+  {
+    day: 6,
+    title: "Cuando producir código deja de ser un bien escaso",
+    format: "Artículo",
+    level: "Medio",
+    icon: "≡",
+    description: "Una reflexión sobre cómo cambia el desarrollo de software cuando generar código deja de ser el principal cuello de botella.",
+    url: "https://elrancodev.com/comunidad"
   }
 ];
 
-const currentDay = 5;
+const currentDay = 6;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");

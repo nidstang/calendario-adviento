@@ -16,4 +16,4 @@ Después visita `http://localhost:8080`.
 
 Edita el array `releases` y la constante `currentDay` en `script.js`. Cada publicación puede apuntar a su URL específica dentro de Skool mediante la propiedad `url`.
 
-La llamada a la acción principal lleva a `https://elrancodev.es`.
+La llamada a la acción principal lleva a `https://elrancodev.com/comunidad`.
