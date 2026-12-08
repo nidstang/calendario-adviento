@@ -52,10 +52,19 @@ const releases = [
     icon: "≡",
     description: "Una reflexión sobre cómo cambia el desarrollo de software cuando generar código deja de ser el principal cuello de botella.",
     url: "https://elrancodev.com/comunidad"
+  },
+  {
+    day: 7,
+    title: "Cómo te cobran los modelos de IA",
+    format: "Vídeo",
+    level: "Básico",
+    icon: "▶",
+    description: "Una explicación sencilla sobre tokens, precios y cómo se calcula el coste real de utilizar los modelos de inteligencia artificial.",
+    url: "https://elrancodev.com/comunidad"
   }
 ];
 
-const currentDay = 6;
+const currentDay = 7;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");
