@@ -61,10 +61,19 @@ const releases = [
     icon: "▶",
     description: "Una explicación sencilla sobre tokens, precios y cómo se calcula el coste real de utilizar los modelos de inteligencia artificial.",
     url: "https://elrancodev.com/comunidad"
+  },
+  {
+    day: 8,
+    title: "¿Cuánto cuesta consumir 286 millones de tokens?",
+    format: "Artículo + infografía",
+    level: "Medio",
+    icon: "≡",
+    description: "Una estimación del coste de consumir 286 millones de tokens, acompañada de una infografía para visualizar las cifras y entender qué significan en la práctica.",
+    url: "https://elrancodev.com/comunidad"
   }
 ];
 
-const currentDay = 7;
+const currentDay = 8;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");
