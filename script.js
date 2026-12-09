@@ -70,10 +70,19 @@ const releases = [
     icon: "≡",
     description: "Una estimación del coste de consumir 286 millones de tokens, acompañada de una infografía para visualizar las cifras y entender qué significan en la práctica.",
     url: "https://elrancodev.com/comunidad"
+  },
+  {
+    day: 9,
+    title: "¿Cuánto me habría costado la IA sin suscripción?",
+    format: "Vídeo",
+    level: "Medio",
+    icon: "▶",
+    description: "Una comparación del coste real de utilizar herramientas de inteligencia artificial mediante suscripción frente a pagar directamente por el consumo realizado.",
+    url: "https://elrancodev.com/comunidad"
   }
 ];
 
-const currentDay = 8;
+const currentDay = 9;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");
