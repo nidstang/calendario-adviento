@@ -79,10 +79,19 @@ const releases = [
     icon: "▶",
     description: "Una comparación del coste real de utilizar herramientas de inteligencia artificial mediante suscripción frente a pagar directamente por el consumo realizado.",
     url: "https://elrancodev.com/comunidad"
+  },
+  {
+    day: 10,
+    title: "Te explico cómo funciona la caché de Claude en 2 minutos",
+    format: "Vídeo",
+    level: "Básico",
+    icon: "▶",
+    description: "Una explicación rápida y visual de cómo Claude reutiliza el contexto mediante su caché, reduciendo el coste y el tiempo de respuesta en conversaciones y tareas repetitivas.",
+    url: "https://elrancodev.com/comunidad"
   }
 ];
 
-const currentDay = 9;
+const currentDay = 10;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");
