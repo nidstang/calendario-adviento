@@ -88,10 +88,19 @@ const releases = [
     icon: "▶",
     description: "Una explicación rápida y visual de cómo Claude reutiliza el contexto mediante su caché, reduciendo el coste y el tiempo de respuesta en conversaciones y tareas repetitivas.",
     url: "https://elrancodev.com/comunidad"
+  },
+  {
+    day: 11,
+    title: "Artículos sobre caché de Claude y OpenAI",
+    format: "Artículo",
+    level: "Básico",
+    icon: "≡",
+    description: "Una selección de artículos para entender cómo funcionan las cachés de Claude y OpenAI, sus diferencias y cuándo pueden ayudarte a reducir costes y tiempos de respuesta.",
+    url: "https://elrancodev.com/comunidad"
   }
 ];
 
-const currentDay = 10;
+const currentDay = 11;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");
