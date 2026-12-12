@@ -97,10 +97,19 @@ const releases = [
     icon: "≡",
     description: "Una selección de artículos para entender cómo funcionan las cachés de Claude y OpenAI, sus diferencias y cuándo pueden ayudarte a reducir costes y tiempos de respuesta.",
     url: "https://elrancodev.com/comunidad"
+  },
+  {
+    day: 12,
+    title: "Día de descanso",
+    format: "Descanso",
+    level: "Recargando",
+    icon: "☕",
+    description: "Hoy no hay contenido nuevo. Toca parar, descansar y volver mañana con la cabeza un poco más fresca.",
+    url: null
   }
 ];
 
-const currentDay = 11;
+const currentDay = 12;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");
@@ -139,7 +148,13 @@ grid.addEventListener("click", event => {
   document.querySelector("#dialogMeta").textContent = `${release.format} · NIVEL ${release.level}`;
   document.querySelector("#dialogTitle").textContent = release.title;
   document.querySelector("#dialogDescription").textContent = release.description;
-  document.querySelector("#dialogLink").href = release.url;
+  const dialogLink = document.querySelector("#dialogLink");
+  dialogLink.hidden = !release.url;
+  if (release.url) {
+    dialogLink.href = release.url;
+  } else {
+    dialogLink.removeAttribute("href");
+  }
   dialog.showModal();
 });
 
