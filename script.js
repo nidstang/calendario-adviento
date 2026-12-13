@@ -106,10 +106,19 @@ const releases = [
     icon: "☕",
     description: "Hoy no hay contenido nuevo. Toca parar, descansar y volver mañana con la cabeza un poco más fresca.",
     url: null
+  },
+  {
+    day: 13,
+    title: "¿Qué suscripción de IA ofrece más por tu dinero?",
+    format: "Recurso",
+    level: "Básico",
+    icon: "◆",
+    description: "Una comparativa práctica para entender qué ofrece cada suscripción de inteligencia artificial y valorar cuál encaja mejor con tus necesidades y presupuesto.",
+    url: "https://elrancodev.com/comunidad"
   }
 ];
 
-const currentDay = 12;
+const currentDay = 13;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");
