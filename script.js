@@ -115,10 +115,19 @@ const releases = [
     icon: "◆",
     description: "Una comparativa práctica para entender qué ofrece cada suscripción de inteligencia artificial y valorar cuál encaja mejor con tus necesidades y presupuesto.",
     url: "https://elrancodev.com/comunidad"
+  },
+  {
+    day: 14,
+    title: "Reflexión sobre IA y productividad",
+    format: "Vídeo",
+    level: "Básico",
+    icon: "▶",
+    description: "Una reflexión sobre cómo la inteligencia artificial está cambiando nuestra forma de trabajar, qué entendemos por productividad y dónde conviene poner el foco.",
+    url: "https://elrancodev.com/comunidad"
   }
 ];
 
-const currentDay = 13;
+const currentDay = 14;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");
