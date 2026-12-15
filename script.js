@@ -124,10 +124,19 @@ const releases = [
     icon: "▶",
     description: "Una reflexión sobre cómo la inteligencia artificial está cambiando nuestra forma de trabajar, qué entendemos por productividad y dónde conviene poner el foco.",
     url: "https://elrancodev.com/comunidad"
+  },
+  {
+    day: 15,
+    title: "La herramienta actual que uso para agentes de código",
+    format: "Recurso",
+    level: "Avanzado",
+    icon: "◆",
+    description: "Un vistazo a la herramienta que utilizo actualmente para trabajar con agentes de código, sus capacidades y el papel que ocupa dentro de mi flujo de desarrollo.",
+    url: "https://elrancodev.com/comunidad"
   }
 ];
 
-const currentDay = 14;
+const currentDay = 15;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");
