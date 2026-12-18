@@ -142,10 +142,19 @@ const releases = [
     icon: "▶",
     description: "Una demostración práctica de cómo utilizo Rex Terminal en mi flujo de trabajo con agentes de código y qué papel desempeña en las tareas más avanzadas.",
     url: "https://elrancodev.com/comunidad"
+  },
+  {
+    day: 17,
+    title: "Walkthrough por Rex Terminal",
+    format: "Vídeo",
+    level: "Medio",
+    icon: "▶",
+    description: "Un recorrido práctico por Rex Terminal para conocer su interfaz, sus funciones principales y cómo se integra en un flujo de trabajo con agentes de código.",
+    url: "https://elrancodev.com/comunidad"
   }
 ];
 
-const currentDay = 16;
+const currentDay = 17;
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#contentDialog");
 const closeDialog = dialog.querySelector(".dialog-close");
